@@ -1,0 +1,24 @@
+{
+  "name": "Fireplace",
+  "version": "3.1.0",
+  "description": "Standalone & Embeddable 3D Sculpted Stone Cyberpunk-Steampunk Fireplace with 11 procedural fire modes",
+  "type": "luno-web-app",
+  "entrypoint": {
+    "file": "src/Fireplace.js",
+    "class": "Fireplace",
+    "method": "run"
+  },
+  "main": [
+    "src/HoloFireplace.js",
+    "src/Fireplace.js"
+  ],
+  "library": [
+    "DomBasics.js",
+    "UITools.js",
+    "ThreeJSLoader.js"
+  ],
+  "styles": [],
+  "processedCountSinceCheckpoint": 0,
+  "lastCheckpointTime": "2026-12-02T08:45:00.000Z",
+  "pendingCheckpointDescription": "Merged flurry/contour/vein flame shaders, fixed ash/coal bed, added 3D sculpted stone surround"
+}
