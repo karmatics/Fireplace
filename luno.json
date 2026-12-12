@@ -18,6 +18,18 @@
     "ThreeJSLoader.js"
   ],
   "styles": [],
+  "visibilitySets": {
+    "fireplace-integration-light": {
+      "description": "Lean HoloFireplace mountInto & wall-cutout integration surface",
+      "trimMode": "public",
+      "libraryMode": "none",
+      "files": [
+        "Fireplace/luno.json",
+        "Fireplace/src/HoloFireplace.js:public",
+        "Fireplace/src/Fireplace.js:skeleton"
+      ]
+    }
+  },
   "processedCountSinceCheckpoint": 0,
   "lastCheckpointTime": "2026-12-02T08:45:00.000Z",
   "pendingCheckpointDescription": "Merged flurry/contour/vein flame shaders, fixed ash/coal bed, added 3D sculpted stone surround"
